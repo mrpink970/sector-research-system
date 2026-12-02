@@ -6999,3 +6999,31 @@ date,sector,signal_etf,selected_etf,direction,total_score,signal_state,score_cha
 2026-11-30,Technology,XLK,,none,-1,Neutral,4,5
 2026-11-30,Energy,XLE,ERY,short,-3,Bear,0,6
 2026-11-30,Semiconductors,SMH,SOXS,short,-4,Bear,2,7
+2026-12-01,Communication Services,XLC,LTL,long,7,Strong Bull,0,1
+2026-12-01,Biotechnology,XBI,LABU,long,6,Strong Bull,0,2
+2026-12-01,Consumer Discretionary,XLY,WANT,long,5,Bull,-2,3
+2026-12-01,Industrials,XLI,DUSL,long,4,Bull,5,4
+2026-12-01,Real Estate,XLRE,DRN,long,3,Bull,0,5
+2026-12-01,Utilities,XLU,UTSL,long,3,Bull,0,5
+2026-12-01,Consumer Staples,XLP,,none,2,Neutral,-1,6
+2026-12-01,Financials,XLF,,none,2,Neutral,-3,6
+2026-12-01,Healthcare,XLV,,none,2,Neutral,-1,6
+2026-12-01,Materials,XLB,,none,1,Neutral,-4,7
+2026-12-01,Energy,XLE,,none,-1,Neutral,2,8
+2026-12-01,Nasdaq Growth,QQQ,SQQQ,short,-3,Bear,-2,9
+2026-12-01,Technology,XLK,TECS,short,-3,Bear,-2,9
+2026-12-01,Semiconductors,SMH,SOXS,short,-4,Bear,0,10
+2026-12-02,Communication Services,XLC,LTL,long,7,Strong Bull,0,1
+2026-12-02,Biotechnology,XBI,LABU,long,6,Strong Bull,0,2
+2026-12-02,Consumer Discretionary,XLY,WANT,long,5,Bull,0,3
+2026-12-02,Industrials,XLI,DUSL,long,4,Bull,0,4
+2026-12-02,Consumer Staples,XLP,UGE,long,3,Bull,1,5
+2026-12-02,Financials,XLF,FAS,long,3,Bull,1,5
+2026-12-02,Real Estate,XLRE,DRN,long,3,Bull,0,5
+2026-12-02,Utilities,XLU,UTSL,long,3,Bull,0,5
+2026-12-02,Healthcare,XLV,,none,1,Neutral,-1,6
+2026-12-02,Materials,XLB,,none,1,Neutral,0,6
+2026-12-02,Energy,XLE,,none,-1,Neutral,0,7
+2026-12-02,Nasdaq Growth,QQQ,,none,-1,Neutral,2,7
+2026-12-02,Technology,XLK,,none,-1,Neutral,2,7
+2026-12-02,Semiconductors,SMH,,none,-2,Neutral,2,8
