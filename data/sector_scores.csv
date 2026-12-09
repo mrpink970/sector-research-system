@@ -6999,3 +6999,17 @@ date,sector,signal_etf,selected_etf,direction,total_score,signal_state,score_cha
 2026-12-07,Nasdaq Growth,QQQ,SQQQ,short,-4,Bear,-1,6
 2026-12-07,Technology,XLK,TECS,short,-4,Bear,-1,6
 2026-12-07,Semiconductors,SMH,SOXS,short,-7,Strong Bear,-1,7
+2026-12-08,Biotechnology,XBI,LABU,long,4,Bull,0,1
+2026-12-08,Communication Services,XLC,LTL,long,4,Bull,1,1
+2026-12-08,Consumer Discretionary,XLY,WANT,long,3,Bull,1,2
+2026-12-08,Consumer Staples,XLP,UGE,long,3,Bull,1,2
+2026-12-08,Utilities,XLU,UTSL,long,3,Bull,1,2
+2026-12-08,Healthcare,XLV,,none,2,Neutral,1,3
+2026-12-08,Materials,XLB,,none,2,Neutral,0,3
+2026-12-08,Real Estate,XLRE,,none,2,Neutral,1,3
+2026-12-08,Financials,XLF,,none,1,Neutral,1,4
+2026-12-08,Industrials,XLI,,none,0,Neutral,0,5
+2026-12-08,Energy,XLE,ERY,short,-3,Bear,1,6
+2026-12-08,Nasdaq Growth,QQQ,SQQQ,short,-3,Bear,1,6
+2026-12-08,Technology,XLK,TECS,short,-4,Bear,0,7
+2026-12-08,Semiconductors,SMH,SOXS,short,-7,Strong Bear,0,8
