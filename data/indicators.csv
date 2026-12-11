@@ -1,18 +1,4 @@
 date,sector,signal_etf,trend_score,trend_ignition_score,momentum_score,relative_strength_score,rs_persistence_score,momentum_exhaustion_score,volatility_score
-2024-12-10,Biotechnology,XBI,0,0,0,0,0,0,0
-2024-12-10,Communication Services,XLC,0,0,0,0,0,0,0
-2024-12-10,Consumer Discretionary,XLY,0,0,0,0,0,0,0
-2024-12-10,Consumer Staples,XLP,0,0,0,0,0,0,0
-2024-12-10,Energy,XLE,0,0,0,0,0,0,0
-2024-12-10,Financials,XLF,0,0,0,0,0,0,0
-2024-12-10,Healthcare,XLV,0,0,0,0,0,0,0
-2024-12-10,Industrials,XLI,0,0,0,0,0,0,0
-2024-12-10,Materials,XLB,0,0,0,0,0,0,0
-2024-12-10,Nasdaq Growth,QQQ,0,0,0,0,0,0,0
-2024-12-10,Real Estate,XLRE,0,0,0,0,0,0,0
-2024-12-10,Semiconductors,SMH,0,0,0,0,0,0,0
-2024-12-10,Technology,XLK,0,0,0,0,0,0,0
-2024-12-10,Utilities,XLU,0,0,0,0,0,0,0
 2024-12-11,Biotechnology,XBI,0,0,0,0,0,0,0
 2024-12-11,Communication Services,XLC,0,0,0,0,0,0,0
 2024-12-11,Consumer Discretionary,XLY,0,0,0,0,0,0,0
@@ -73,14 +59,14 @@ date,sector,signal_etf,trend_score,trend_ignition_score,momentum_score,relative_
 2024-12-17,Communication Services,XLC,0,0,0,0,0,0,0
 2024-12-17,Consumer Discretionary,XLY,0,0,0,0,0,0,0
 2024-12-17,Consumer Staples,XLP,0,0,0,0,0,0,0
-2024-12-17,Energy,XLE,0,0,-2,0,0,0,0
+2024-12-17,Energy,XLE,0,0,0,0,0,0,0
 2024-12-17,Financials,XLF,0,0,0,0,0,0,0
 2024-12-17,Healthcare,XLV,0,0,0,0,0,0,0
 2024-12-17,Industrials,XLI,0,0,0,0,0,0,0
 2024-12-17,Materials,XLB,0,0,0,0,0,0,0
 2024-12-17,Nasdaq Growth,QQQ,0,0,0,0,0,0,0
 2024-12-17,Real Estate,XLRE,0,0,0,0,0,0,0
-2024-12-17,Semiconductors,SMH,0,0,2,0,0,0,0
+2024-12-17,Semiconductors,SMH,0,0,0,0,0,0,0
 2024-12-17,Technology,XLK,0,0,0,0,0,0,0
 2024-12-17,Utilities,XLU,0,0,0,0,0,0,0
 2024-12-18,Biotechnology,XBI,0,0,-2,0,0,0,0
@@ -139,19 +125,19 @@ date,sector,signal_etf,trend_score,trend_ignition_score,momentum_score,relative_
 2024-12-23,Semiconductors,SMH,0,0,0,0,0,0,0
 2024-12-23,Technology,XLK,0,0,0,0,0,0,0
 2024-12-23,Utilities,XLU,0,0,0,0,0,0,0
-2024-12-24,Biotechnology,XBI,0,0,0,-1,0,0,0
+2024-12-24,Biotechnology,XBI,0,0,0,0,0,0,0
 2024-12-24,Communication Services,XLC,0,0,0,0,0,0,0
 2024-12-24,Consumer Discretionary,XLY,0,0,0,0,0,0,0
-2024-12-24,Consumer Staples,XLP,0,0,0,-1,0,0,0
-2024-12-24,Energy,XLE,0,0,0,-1,0,0,0
+2024-12-24,Consumer Staples,XLP,0,0,0,0,0,0,0
+2024-12-24,Energy,XLE,0,0,0,0,0,0,0
 2024-12-24,Financials,XLF,0,0,0,0,0,0,0
-2024-12-24,Healthcare,XLV,0,0,0,-1,0,0,0
-2024-12-24,Industrials,XLI,0,0,0,-1,0,0,0
-2024-12-24,Materials,XLB,0,0,0,-1,0,0,0
-2024-12-24,Nasdaq Growth,QQQ,0,0,0,1,0,0,0
-2024-12-24,Real Estate,XLRE,0,0,0,-1,0,0,0
-2024-12-24,Semiconductors,SMH,0,0,0,1,0,0,0
-2024-12-24,Technology,XLK,0,0,0,1,0,0,0
+2024-12-24,Healthcare,XLV,0,0,0,0,0,0,0
+2024-12-24,Industrials,XLI,0,0,0,0,0,0,0
+2024-12-24,Materials,XLB,0,0,0,0,0,0,0
+2024-12-24,Nasdaq Growth,QQQ,0,0,0,0,0,0,0
+2024-12-24,Real Estate,XLRE,0,0,0,0,0,0,0
+2024-12-24,Semiconductors,SMH,0,0,0,0,0,0,0
+2024-12-24,Technology,XLK,0,0,0,0,0,0,0
 2024-12-24,Utilities,XLU,0,0,0,0,0,0,0
 2024-12-26,Biotechnology,XBI,0,0,0,-1,0,0,0
 2024-12-26,Communication Services,XLC,0,0,0,0,0,0,0
@@ -171,14 +157,14 @@ date,sector,signal_etf,trend_score,trend_ignition_score,momentum_score,relative_
 2024-12-27,Communication Services,XLC,0,0,0,-1,0,0,0
 2024-12-27,Consumer Discretionary,XLY,0,0,0,0,0,0,0
 2024-12-27,Consumer Staples,XLP,0,0,0,-1,0,0,0
-2024-12-27,Energy,XLE,0,0,0,-1,-1,0,0
+2024-12-27,Energy,XLE,0,0,0,-1,0,0,0
 2024-12-27,Financials,XLF,0,0,0,0,0,0,0
 2024-12-27,Healthcare,XLV,0,0,0,0,0,0,0
 2024-12-27,Industrials,XLI,0,0,0,0,0,0,0
-2024-12-27,Materials,XLB,0,0,0,-1,-1,0,0
+2024-12-27,Materials,XLB,0,0,0,-1,0,0,0
 2024-12-27,Nasdaq Growth,QQQ,0,0,0,0,0,0,0
-2024-12-27,Real Estate,XLRE,0,0,0,-1,-1,0,0
-2024-12-27,Semiconductors,SMH,0,0,0,1,1,0,0
+2024-12-27,Real Estate,XLRE,0,0,0,-1,0,0,0
+2024-12-27,Semiconductors,SMH,0,0,0,1,0,0,0
 2024-12-27,Technology,XLK,0,0,0,0,0,0,0
 2024-12-27,Utilities,XLU,0,0,0,0,0,0,0
 2024-12-30,Biotechnology,XBI,0,0,0,0,0,0,0
@@ -335,20 +321,20 @@ date,sector,signal_etf,trend_score,trend_ignition_score,momentum_score,relative_
 2025-01-15,Semiconductors,SMH,0,0,0,0,0,0,0
 2025-01-15,Technology,XLK,0,0,0,0,0,0,0
 2025-01-15,Utilities,XLU,0,0,0,0,0,0,0
-2025-01-16,Biotechnology,XBI,0,-1,-2,-1,-1,0,0
-2025-01-16,Communication Services,XLC,0,-1,0,0,0,0,0
-2025-01-16,Consumer Discretionary,XLY,0,-1,0,0,0,0,0
-2025-01-16,Consumer Staples,XLP,0,-1,0,-1,0,0,0
-2025-01-16,Energy,XLE,0,1,2,1,1,-1,0
-2025-01-16,Financials,XLF,0,-1,0,1,0,0,0
-2025-01-16,Healthcare,XLV,0,-1,0,0,0,0,0
-2025-01-16,Industrials,XLI,0,-1,0,1,0,0,0
-2025-01-16,Materials,XLB,0,-1,2,1,1,0,0
-2025-01-16,Nasdaq Growth,QQQ,0,-1,0,0,0,0,0
-2025-01-16,Real Estate,XLRE,0,-1,0,0,0,0,0
-2025-01-16,Semiconductors,SMH,0,1,0,1,0,0,0
-2025-01-16,Technology,XLK,0,-1,0,0,0,0,0
-2025-01-16,Utilities,XLU,0,-1,0,1,0,0,0
+2025-01-16,Biotechnology,XBI,0,0,-2,-1,-1,0,0
+2025-01-16,Communication Services,XLC,0,0,0,0,0,0,0
+2025-01-16,Consumer Discretionary,XLY,0,0,0,0,0,0,0
+2025-01-16,Consumer Staples,XLP,0,0,0,-1,0,0,0
+2025-01-16,Energy,XLE,0,0,2,1,1,-1,0
+2025-01-16,Financials,XLF,0,0,0,1,0,0,0
+2025-01-16,Healthcare,XLV,0,0,0,0,0,0,0
+2025-01-16,Industrials,XLI,0,0,0,1,0,0,0
+2025-01-16,Materials,XLB,0,0,2,1,1,0,0
+2025-01-16,Nasdaq Growth,QQQ,0,0,0,0,0,0,0
+2025-01-16,Real Estate,XLRE,0,0,0,0,0,0,0
+2025-01-16,Semiconductors,SMH,0,0,0,1,0,0,0
+2025-01-16,Technology,XLK,0,0,0,0,0,0,0
+2025-01-16,Utilities,XLU,0,0,0,1,0,0,0
 2025-01-17,Biotechnology,XBI,0,-1,0,-1,-1,0,0
 2025-01-17,Communication Services,XLC,0,-1,0,-1,0,0,0
 2025-01-17,Consumer Discretionary,XLY,0,-1,0,0,0,0,0
@@ -685,20 +671,20 @@ date,sector,signal_etf,trend_score,trend_ignition_score,momentum_score,relative_
 2025-02-21,Semiconductors,SMH,0,-1,0,0,0,0,0
 2025-02-21,Technology,XLK,0,1,0,0,0,0,0
 2025-02-21,Utilities,XLU,0,1,0,1,0,0,0
-2025-02-24,Biotechnology,XBI,-2,1,0,0,0,0,0
-2025-02-24,Communication Services,XLC,2,1,0,0,0,0,0
-2025-02-24,Consumer Discretionary,XLY,-2,-1,-2,-1,-1,0,0
-2025-02-24,Consumer Staples,XLP,2,1,0,1,0,0,0
-2025-02-24,Energy,XLE,2,-1,0,1,0,0,0
-2025-02-24,Financials,XLF,2,1,0,0,0,0,0
-2025-02-24,Healthcare,XLV,2,1,0,0,0,0,0
-2025-02-24,Industrials,XLI,-2,-1,0,0,0,0,0
-2025-02-24,Materials,XLB,2,1,0,0,0,0,0
-2025-02-24,Nasdaq Growth,QQQ,-2,1,0,0,0,0,0
-2025-02-24,Real Estate,XLRE,2,1,0,0,0,0,0
-2025-02-24,Semiconductors,SMH,-2,-1,0,0,0,-1,0
-2025-02-24,Technology,XLK,-2,-1,0,0,0,0,0
-2025-02-24,Utilities,XLU,2,1,0,1,0,0,0
+2025-02-24,Biotechnology,XBI,0,1,0,0,0,0,0
+2025-02-24,Communication Services,XLC,0,1,0,0,0,0,0
+2025-02-24,Consumer Discretionary,XLY,0,-1,-2,-1,-1,0,0
+2025-02-24,Consumer Staples,XLP,0,1,0,1,0,0,0
+2025-02-24,Energy,XLE,0,-1,0,1,0,0,0
+2025-02-24,Financials,XLF,0,1,0,0,0,0,0
+2025-02-24,Healthcare,XLV,0,1,0,0,0,0,0
+2025-02-24,Industrials,XLI,0,-1,0,0,0,0,0
+2025-02-24,Materials,XLB,0,1,0,0,0,0,0
+2025-02-24,Nasdaq Growth,QQQ,0,1,0,0,0,0,0
+2025-02-24,Real Estate,XLRE,0,1,0,0,0,0,0
+2025-02-24,Semiconductors,SMH,0,-1,0,0,0,-1,0
+2025-02-24,Technology,XLK,0,-1,0,0,0,0,0
+2025-02-24,Utilities,XLU,0,1,0,1,0,0,0
 2025-02-25,Biotechnology,XBI,-2,-1,0,0,0,0,0
 2025-02-25,Communication Services,XLC,2,1,0,0,0,0,0
 2025-02-25,Consumer Discretionary,XLY,-2,-1,-2,-1,-1,0,0
@@ -7013,3 +6999,17 @@ date,sector,signal_etf,trend_score,trend_ignition_score,momentum_score,relative_
 2026-12-09,Semiconductors,SMH,-2,-1,-2,0,0,0,-1
 2026-12-09,Technology,XLK,-2,-1,0,0,0,0,0
 2026-12-09,Utilities,XLU,2,1,0,0,0,0,0
+2026-12-10,Biotechnology,XBI,2,1,-2,0,0,0,0
+2026-12-10,Communication Services,XLC,2,1,0,1,1,-1,0
+2026-12-10,Consumer Discretionary,XLY,-2,-1,-2,0,0,0,0
+2026-12-10,Consumer Staples,XLP,2,1,0,0,0,0,0
+2026-12-10,Energy,XLE,-2,1,0,1,1,0,0
+2026-12-10,Financials,XLF,-2,-1,0,0,0,0,0
+2026-12-10,Healthcare,XLV,-2,-1,0,0,0,0,0
+2026-12-10,Industrials,XLI,-2,1,-2,0,0,0,0
+2026-12-10,Materials,XLB,-2,-1,-2,0,0,0,0
+2026-12-10,Nasdaq Growth,QQQ,-2,-1,-2,0,0,0,0
+2026-12-10,Real Estate,XLRE,2,-1,0,0,0,0,0
+2026-12-10,Semiconductors,SMH,-2,-1,-2,0,0,0,-1
+2026-12-10,Technology,XLK,-2,-1,-2,0,0,0,0
+2026-12-10,Utilities,XLU,2,1,0,0,0,0,0

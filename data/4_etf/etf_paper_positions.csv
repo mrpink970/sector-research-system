@@ -1,1 +1,2 @@
 ticker,regime,entry_date,entry_price,shares,highest_price,trailing_stop,rank_score_at_entry
+TQQQ,bull,2026-12-10,47.5,64,49.91,43.9208,-7.914
