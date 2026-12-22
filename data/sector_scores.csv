@@ -1,74 +1,4 @@
 date,sector,signal_etf,selected_etf,direction,total_score,signal_state,score_change,rank
-2024-12-16,Biotechnology,XBI,,none,0,Neutral,0,1
-2024-12-16,Communication Services,XLC,,none,0,Neutral,0,1
-2024-12-16,Consumer Discretionary,XLY,,none,0,Neutral,0,1
-2024-12-16,Consumer Staples,XLP,,none,0,Neutral,0,1
-2024-12-16,Energy,XLE,,none,0,Neutral,0,1
-2024-12-16,Financials,XLF,,none,0,Neutral,0,1
-2024-12-16,Healthcare,XLV,,none,0,Neutral,0,1
-2024-12-16,Industrials,XLI,,none,0,Neutral,0,1
-2024-12-16,Materials,XLB,,none,0,Neutral,0,1
-2024-12-16,Nasdaq Growth,QQQ,,none,0,Neutral,0,1
-2024-12-16,Real Estate,XLRE,,none,0,Neutral,0,1
-2024-12-16,Semiconductors,SMH,,none,0,Neutral,0,1
-2024-12-16,Technology,XLK,,none,0,Neutral,0,1
-2024-12-16,Utilities,XLU,,none,0,Neutral,0,1
-2024-12-17,Biotechnology,XBI,,none,0,Neutral,0,1
-2024-12-17,Communication Services,XLC,,none,0,Neutral,0,1
-2024-12-17,Consumer Discretionary,XLY,,none,0,Neutral,0,1
-2024-12-17,Consumer Staples,XLP,,none,0,Neutral,0,1
-2024-12-17,Energy,XLE,,none,0,Neutral,0,1
-2024-12-17,Financials,XLF,,none,0,Neutral,0,1
-2024-12-17,Healthcare,XLV,,none,0,Neutral,0,1
-2024-12-17,Industrials,XLI,,none,0,Neutral,0,1
-2024-12-17,Materials,XLB,,none,0,Neutral,0,1
-2024-12-17,Nasdaq Growth,QQQ,,none,0,Neutral,0,1
-2024-12-17,Real Estate,XLRE,,none,0,Neutral,0,1
-2024-12-17,Semiconductors,SMH,,none,0,Neutral,0,1
-2024-12-17,Technology,XLK,,none,0,Neutral,0,1
-2024-12-17,Utilities,XLU,,none,0,Neutral,0,1
-2024-12-18,Biotechnology,XBI,,none,0,Neutral,0,1
-2024-12-18,Communication Services,XLC,,none,0,Neutral,0,1
-2024-12-18,Consumer Discretionary,XLY,,none,0,Neutral,0,1
-2024-12-18,Consumer Staples,XLP,,none,0,Neutral,0,1
-2024-12-18,Energy,XLE,,none,0,Neutral,0,1
-2024-12-18,Financials,XLF,,none,0,Neutral,0,1
-2024-12-18,Healthcare,XLV,,none,0,Neutral,0,1
-2024-12-18,Industrials,XLI,,none,0,Neutral,0,1
-2024-12-18,Materials,XLB,,none,0,Neutral,0,1
-2024-12-18,Nasdaq Growth,QQQ,,none,0,Neutral,0,1
-2024-12-18,Real Estate,XLRE,,none,0,Neutral,0,1
-2024-12-18,Semiconductors,SMH,,none,0,Neutral,0,1
-2024-12-18,Technology,XLK,,none,0,Neutral,0,1
-2024-12-18,Utilities,XLU,,none,0,Neutral,0,1
-2024-12-19,Biotechnology,XBI,,none,0,Neutral,0,1
-2024-12-19,Communication Services,XLC,,none,0,Neutral,0,1
-2024-12-19,Consumer Discretionary,XLY,,none,0,Neutral,0,1
-2024-12-19,Consumer Staples,XLP,,none,0,Neutral,0,1
-2024-12-19,Energy,XLE,,none,0,Neutral,0,1
-2024-12-19,Financials,XLF,,none,0,Neutral,0,1
-2024-12-19,Healthcare,XLV,,none,0,Neutral,0,1
-2024-12-19,Industrials,XLI,,none,0,Neutral,0,1
-2024-12-19,Materials,XLB,,none,0,Neutral,0,1
-2024-12-19,Nasdaq Growth,QQQ,,none,0,Neutral,0,1
-2024-12-19,Real Estate,XLRE,,none,0,Neutral,0,1
-2024-12-19,Semiconductors,SMH,,none,0,Neutral,0,1
-2024-12-19,Technology,XLK,,none,0,Neutral,0,1
-2024-12-19,Utilities,XLU,,none,0,Neutral,0,1
-2024-12-20,Biotechnology,XBI,,none,0,Neutral,0,1
-2024-12-20,Communication Services,XLC,,none,0,Neutral,0,1
-2024-12-20,Consumer Discretionary,XLY,,none,0,Neutral,0,1
-2024-12-20,Consumer Staples,XLP,,none,0,Neutral,0,1
-2024-12-20,Energy,XLE,,none,0,Neutral,0,1
-2024-12-20,Financials,XLF,,none,0,Neutral,0,1
-2024-12-20,Healthcare,XLV,,none,0,Neutral,0,1
-2024-12-20,Industrials,XLI,,none,0,Neutral,0,1
-2024-12-20,Materials,XLB,,none,0,Neutral,0,1
-2024-12-20,Nasdaq Growth,QQQ,,none,0,Neutral,0,1
-2024-12-20,Real Estate,XLRE,,none,0,Neutral,0,1
-2024-12-20,Semiconductors,SMH,,none,0,Neutral,0,1
-2024-12-20,Technology,XLK,,none,0,Neutral,0,1
-2024-12-20,Utilities,XLU,,none,0,Neutral,0,1
 2024-12-23,Biotechnology,XBI,,none,0,Neutral,0,1
 2024-12-23,Communication Services,XLC,,none,0,Neutral,0,1
 2024-12-23,Consumer Discretionary,XLY,,none,0,Neutral,0,1
@@ -79,10 +9,10 @@ date,sector,signal_etf,selected_etf,direction,total_score,signal_state,score_cha
 2024-12-23,Industrials,XLI,,none,0,Neutral,0,1
 2024-12-23,Materials,XLB,,none,0,Neutral,0,1
 2024-12-23,Nasdaq Growth,QQQ,,none,0,Neutral,0,1
+2024-12-23,Real Estate,XLRE,,none,0,Neutral,0,1
 2024-12-23,Semiconductors,SMH,,none,0,Neutral,0,1
 2024-12-23,Technology,XLK,,none,0,Neutral,0,1
 2024-12-23,Utilities,XLU,,none,0,Neutral,0,1
-2024-12-23,Real Estate,XLRE,,none,-2,Neutral,-2,2
 2024-12-24,Biotechnology,XBI,,none,0,Neutral,0,1
 2024-12-24,Communication Services,XLC,,none,0,Neutral,0,1
 2024-12-24,Consumer Discretionary,XLY,,none,0,Neutral,0,1
@@ -93,7 +23,7 @@ date,sector,signal_etf,selected_etf,direction,total_score,signal_state,score_cha
 2024-12-24,Industrials,XLI,,none,0,Neutral,0,1
 2024-12-24,Materials,XLB,,none,0,Neutral,0,1
 2024-12-24,Nasdaq Growth,QQQ,,none,0,Neutral,0,1
-2024-12-24,Real Estate,XLRE,,none,0,Neutral,2,1
+2024-12-24,Real Estate,XLRE,,none,0,Neutral,0,1
 2024-12-24,Semiconductors,SMH,,none,0,Neutral,0,1
 2024-12-24,Technology,XLK,,none,0,Neutral,0,1
 2024-12-24,Utilities,XLU,,none,0,Neutral,0,1
@@ -139,83 +69,83 @@ date,sector,signal_etf,selected_etf,direction,total_score,signal_state,score_cha
 2024-12-30,Semiconductors,SMH,,none,0,Neutral,0,1
 2024-12-30,Technology,XLK,,none,0,Neutral,0,1
 2024-12-30,Utilities,XLU,,none,0,Neutral,0,1
-2024-12-31,Healthcare,XLV,,none,1,Neutral,1,1
-2024-12-31,Biotechnology,XBI,,none,0,Neutral,0,2
-2024-12-31,Communication Services,XLC,,none,0,Neutral,0,2
-2024-12-31,Consumer Staples,XLP,,none,0,Neutral,0,2
-2024-12-31,Energy,XLE,,none,0,Neutral,0,2
-2024-12-31,Financials,XLF,,none,0,Neutral,0,2
-2024-12-31,Industrials,XLI,,none,0,Neutral,0,2
-2024-12-31,Materials,XLB,,none,0,Neutral,0,2
-2024-12-31,Nasdaq Growth,QQQ,,none,0,Neutral,0,2
-2024-12-31,Real Estate,XLRE,,none,0,Neutral,0,2
-2024-12-31,Semiconductors,SMH,,none,0,Neutral,0,2
-2024-12-31,Technology,XLK,,none,0,Neutral,0,2
-2024-12-31,Utilities,XLU,,none,0,Neutral,0,2
-2024-12-31,Consumer Discretionary,XLY,,none,-1,Neutral,-1,3
-2025-01-02,Energy,XLE,,none,1,Neutral,1,1
-2025-01-02,Healthcare,XLV,,none,1,Neutral,0,1
-2025-01-02,Utilities,XLU,,none,1,Neutral,1,1
-2025-01-02,Biotechnology,XBI,,none,0,Neutral,0,2
-2025-01-02,Communication Services,XLC,,none,0,Neutral,0,2
-2025-01-02,Consumer Staples,XLP,,none,0,Neutral,0,2
-2025-01-02,Financials,XLF,,none,0,Neutral,0,2
-2025-01-02,Industrials,XLI,,none,0,Neutral,0,2
-2025-01-02,Nasdaq Growth,QQQ,,none,0,Neutral,0,2
-2025-01-02,Real Estate,XLRE,,none,0,Neutral,0,2
-2025-01-02,Semiconductors,SMH,,none,0,Neutral,0,2
-2025-01-02,Technology,XLK,,none,0,Neutral,0,2
-2025-01-02,Materials,XLB,,none,-1,Neutral,-1,3
-2025-01-02,Consumer Discretionary,XLY,SCC,short,-3,Bear,-2,4
-2025-01-03,Energy,XLE,,none,1,Neutral,0,1
-2025-01-03,Semiconductors,SMH,,none,1,Neutral,1,1
-2025-01-03,Biotechnology,XBI,,none,0,Neutral,0,2
-2025-01-03,Communication Services,XLC,,none,0,Neutral,0,2
-2025-01-03,Financials,XLF,,none,0,Neutral,0,2
-2025-01-03,Healthcare,XLV,,none,0,Neutral,-1,2
-2025-01-03,Industrials,XLI,,none,0,Neutral,0,2
-2025-01-03,Nasdaq Growth,QQQ,,none,0,Neutral,0,2
-2025-01-03,Real Estate,XLRE,,none,0,Neutral,0,2
-2025-01-03,Technology,XLK,,none,0,Neutral,0,2
-2025-01-03,Utilities,XLU,,none,0,Neutral,-1,2
-2025-01-03,Consumer Staples,XLP,,none,-1,Neutral,-1,3
-2025-01-03,Materials,XLB,,none,-1,Neutral,0,3
-2025-01-03,Consumer Discretionary,XLY,,none,-2,Neutral,1,4
-2025-01-06,Semiconductors,SMH,SOXL,long,3,Bull,2,1
-2025-01-06,Energy,XLE,,none,2,Neutral,1,2
-2025-01-06,Biotechnology,XBI,,none,0,Neutral,0,3
-2025-01-06,Communication Services,XLC,,none,0,Neutral,0,3
-2025-01-06,Financials,XLF,,none,0,Neutral,0,3
-2025-01-06,Healthcare,XLV,,none,0,Neutral,0,3
-2025-01-06,Industrials,XLI,,none,0,Neutral,0,3
-2025-01-06,Nasdaq Growth,QQQ,,none,0,Neutral,0,3
-2025-01-06,Real Estate,XLRE,,none,0,Neutral,0,3
-2025-01-06,Technology,XLK,,none,0,Neutral,0,3
-2025-01-06,Utilities,XLU,,none,0,Neutral,0,3
-2025-01-06,Consumer Staples,XLP,,none,-1,Neutral,0,4
-2025-01-06,Consumer Discretionary,XLY,,none,-2,Neutral,0,5
-2025-01-06,Materials,XLB,,none,-2,Neutral,-1,5
-2025-01-07,Energy,XLE,ERX,long,4,Bull,2,1
-2025-01-07,Semiconductors,SMH,,none,2,Neutral,-1,2
-2025-01-07,Biotechnology,XBI,,none,1,Neutral,1,3
-2025-01-07,Communication Services,XLC,,none,0,Neutral,0,4
-2025-01-07,Financials,XLF,,none,0,Neutral,0,4
-2025-01-07,Healthcare,XLV,,none,0,Neutral,0,4
-2025-01-07,Industrials,XLI,,none,0,Neutral,0,4
-2025-01-07,Materials,XLB,,none,0,Neutral,2,4
-2025-01-07,Nasdaq Growth,QQQ,,none,0,Neutral,0,4
-2025-01-07,Real Estate,XLRE,,none,0,Neutral,0,4
-2025-01-07,Technology,XLK,,none,0,Neutral,0,4
-2025-01-07,Utilities,XLU,,none,0,Neutral,0,4
-2025-01-07,Consumer Discretionary,XLY,,none,-2,Neutral,0,5
-2025-01-07,Consumer Staples,XLP,,none,-2,Neutral,-1,5
-2025-01-08,Semiconductors,SMH,SOXL,long,4,Bull,2,1
-2025-01-08,Energy,XLE,,none,1,Neutral,-3,2
+2024-12-31,Biotechnology,XBI,,none,0,Neutral,0,1
+2024-12-31,Communication Services,XLC,,none,0,Neutral,0,1
+2024-12-31,Consumer Discretionary,XLY,,none,0,Neutral,0,1
+2024-12-31,Consumer Staples,XLP,,none,0,Neutral,0,1
+2024-12-31,Energy,XLE,,none,0,Neutral,0,1
+2024-12-31,Financials,XLF,,none,0,Neutral,0,1
+2024-12-31,Healthcare,XLV,,none,0,Neutral,0,1
+2024-12-31,Industrials,XLI,,none,0,Neutral,0,1
+2024-12-31,Materials,XLB,,none,0,Neutral,0,1
+2024-12-31,Nasdaq Growth,QQQ,,none,0,Neutral,0,1
+2024-12-31,Real Estate,XLRE,,none,0,Neutral,0,1
+2024-12-31,Semiconductors,SMH,,none,0,Neutral,0,1
+2024-12-31,Technology,XLK,,none,0,Neutral,0,1
+2024-12-31,Utilities,XLU,,none,0,Neutral,0,1
+2025-01-02,Biotechnology,XBI,,none,0,Neutral,0,1
+2025-01-02,Communication Services,XLC,,none,0,Neutral,0,1
+2025-01-02,Consumer Staples,XLP,,none,0,Neutral,0,1
+2025-01-02,Energy,XLE,,none,0,Neutral,0,1
+2025-01-02,Financials,XLF,,none,0,Neutral,0,1
+2025-01-02,Healthcare,XLV,,none,0,Neutral,0,1
+2025-01-02,Industrials,XLI,,none,0,Neutral,0,1
+2025-01-02,Materials,XLB,,none,0,Neutral,0,1
+2025-01-02,Nasdaq Growth,QQQ,,none,0,Neutral,0,1
+2025-01-02,Real Estate,XLRE,,none,0,Neutral,0,1
+2025-01-02,Semiconductors,SMH,,none,0,Neutral,0,1
+2025-01-02,Technology,XLK,,none,0,Neutral,0,1
+2025-01-02,Utilities,XLU,,none,0,Neutral,0,1
+2025-01-02,Consumer Discretionary,XLY,,none,-2,Neutral,-2,2
+2025-01-03,Biotechnology,XBI,,none,0,Neutral,0,1
+2025-01-03,Communication Services,XLC,,none,0,Neutral,0,1
+2025-01-03,Consumer Discretionary,XLY,,none,0,Neutral,2,1
+2025-01-03,Consumer Staples,XLP,,none,0,Neutral,0,1
+2025-01-03,Energy,XLE,,none,0,Neutral,0,1
+2025-01-03,Financials,XLF,,none,0,Neutral,0,1
+2025-01-03,Healthcare,XLV,,none,0,Neutral,0,1
+2025-01-03,Industrials,XLI,,none,0,Neutral,0,1
+2025-01-03,Materials,XLB,,none,0,Neutral,0,1
+2025-01-03,Nasdaq Growth,QQQ,,none,0,Neutral,0,1
+2025-01-03,Real Estate,XLRE,,none,0,Neutral,0,1
+2025-01-03,Semiconductors,SMH,,none,0,Neutral,0,1
+2025-01-03,Technology,XLK,,none,0,Neutral,0,1
+2025-01-03,Utilities,XLU,,none,0,Neutral,0,1
+2025-01-06,Semiconductors,SMH,,none,2,Neutral,2,1
+2025-01-06,Biotechnology,XBI,,none,0,Neutral,0,2
+2025-01-06,Communication Services,XLC,,none,0,Neutral,0,2
+2025-01-06,Consumer Discretionary,XLY,,none,0,Neutral,0,2
+2025-01-06,Consumer Staples,XLP,,none,0,Neutral,0,2
+2025-01-06,Energy,XLE,,none,0,Neutral,0,2
+2025-01-06,Financials,XLF,,none,0,Neutral,0,2
+2025-01-06,Healthcare,XLV,,none,0,Neutral,0,2
+2025-01-06,Industrials,XLI,,none,0,Neutral,0,2
+2025-01-06,Materials,XLB,,none,0,Neutral,0,2
+2025-01-06,Nasdaq Growth,QQQ,,none,0,Neutral,0,2
+2025-01-06,Real Estate,XLRE,,none,0,Neutral,0,2
+2025-01-06,Technology,XLK,,none,0,Neutral,0,2
+2025-01-06,Utilities,XLU,,none,0,Neutral,0,2
+2025-01-07,Energy,XLE,,none,2,Neutral,2,1
+2025-01-07,Biotechnology,XBI,,none,0,Neutral,0,2
+2025-01-07,Communication Services,XLC,,none,0,Neutral,0,2
+2025-01-07,Consumer Discretionary,XLY,,none,0,Neutral,0,2
+2025-01-07,Consumer Staples,XLP,,none,0,Neutral,0,2
+2025-01-07,Financials,XLF,,none,0,Neutral,0,2
+2025-01-07,Healthcare,XLV,,none,0,Neutral,0,2
+2025-01-07,Industrials,XLI,,none,0,Neutral,0,2
+2025-01-07,Materials,XLB,,none,0,Neutral,0,2
+2025-01-07,Nasdaq Growth,QQQ,,none,0,Neutral,0,2
+2025-01-07,Real Estate,XLRE,,none,0,Neutral,0,2
+2025-01-07,Semiconductors,SMH,,none,0,Neutral,-2,2
+2025-01-07,Technology,XLK,,none,0,Neutral,0,2
+2025-01-07,Utilities,XLU,,none,0,Neutral,0,2
+2025-01-08,Semiconductors,SMH,SOXL,long,3,Bull,3,1
 2025-01-08,Healthcare,XLV,,none,1,Neutral,1,2
-2025-01-08,Biotechnology,XBI,,none,0,Neutral,-1,3
+2025-01-08,Biotechnology,XBI,,none,0,Neutral,0,3
 2025-01-08,Communication Services,XLC,,none,0,Neutral,0,3
-2025-01-08,Consumer Discretionary,XLY,,none,0,Neutral,2,3
-2025-01-08,Consumer Staples,XLP,,none,0,Neutral,2,3
+2025-01-08,Consumer Discretionary,XLY,,none,0,Neutral,0,3
+2025-01-08,Consumer Staples,XLP,,none,0,Neutral,0,3
+2025-01-08,Energy,XLE,,none,0,Neutral,-2,3
 2025-01-08,Financials,XLF,,none,0,Neutral,0,3
 2025-01-08,Industrials,XLI,,none,0,Neutral,0,3
 2025-01-08,Materials,XLB,,none,0,Neutral,0,3
@@ -223,22 +153,22 @@ date,sector,signal_etf,selected_etf,direction,total_score,signal_state,score_cha
 2025-01-08,Real Estate,XLRE,,none,0,Neutral,0,3
 2025-01-08,Technology,XLK,,none,0,Neutral,0,3
 2025-01-08,Utilities,XLU,,none,0,Neutral,0,3
-2025-01-10,Energy,XLE,,none,2,Neutral,1,1
-2025-01-10,Healthcare,XLV,,none,1,Neutral,0,2
-2025-01-10,Utilities,XLU,,none,1,Neutral,1,2
-2025-01-10,Biotechnology,XBI,,none,0,Neutral,0,3
-2025-01-10,Communication Services,XLC,,none,0,Neutral,0,3
-2025-01-10,Consumer Staples,XLP,,none,0,Neutral,0,3
-2025-01-10,Financials,XLF,,none,0,Neutral,0,3
-2025-01-10,Industrials,XLI,,none,0,Neutral,0,3
-2025-01-10,Materials,XLB,,none,0,Neutral,0,3
-2025-01-10,Nasdaq Growth,QQQ,,none,0,Neutral,0,3
-2025-01-10,Real Estate,XLRE,,none,0,Neutral,0,3
-2025-01-10,Semiconductors,SMH,,none,0,Neutral,-4,3
-2025-01-10,Technology,XLK,,none,0,Neutral,0,3
-2025-01-10,Consumer Discretionary,XLY,,none,-1,Neutral,-1,4
+2025-01-10,Energy,XLE,,none,1,Neutral,1,1
+2025-01-10,Healthcare,XLV,,none,1,Neutral,0,1
+2025-01-10,Utilities,XLU,,none,1,Neutral,1,1
+2025-01-10,Biotechnology,XBI,,none,0,Neutral,0,2
+2025-01-10,Communication Services,XLC,,none,0,Neutral,0,2
+2025-01-10,Consumer Staples,XLP,,none,0,Neutral,0,2
+2025-01-10,Financials,XLF,,none,0,Neutral,0,2
+2025-01-10,Industrials,XLI,,none,0,Neutral,0,2
+2025-01-10,Materials,XLB,,none,0,Neutral,0,2
+2025-01-10,Nasdaq Growth,QQQ,,none,0,Neutral,0,2
+2025-01-10,Real Estate,XLRE,,none,0,Neutral,0,2
+2025-01-10,Semiconductors,SMH,,none,0,Neutral,-3,2
+2025-01-10,Technology,XLK,,none,0,Neutral,0,2
+2025-01-10,Consumer Discretionary,XLY,,none,-1,Neutral,-1,3
 2025-01-13,Healthcare,XLV,,none,2,Neutral,1,1
-2025-01-13,Energy,XLE,,none,1,Neutral,-1,2
+2025-01-13,Energy,XLE,,none,1,Neutral,0,2
 2025-01-13,Industrials,XLI,,none,1,Neutral,1,2
 2025-01-13,Materials,XLB,,none,1,Neutral,1,2
 2025-01-13,Biotechnology,XBI,,none,0,Neutral,0,3
@@ -335,90 +265,90 @@ date,sector,signal_etf,selected_etf,direction,total_score,signal_state,score_cha
 2025-01-22,Real Estate,XLRE,,none,0,Neutral,-2,5
 2025-01-22,Utilities,XLU,,none,0,Neutral,-3,5
 2025-01-22,Consumer Staples,XLP,,none,-2,Neutral,0,6
-2025-01-23,Industrials,XLI,DUSL,long,4,Bull,0,1
-2025-01-23,Semiconductors,SMH,SOXL,long,3,Bull,1,2
-2025-01-23,Technology,XLK,TECL,long,3,Bull,1,2
-2025-01-23,Materials,XLB,,none,2,Neutral,1,3
-2025-01-23,Financials,XLF,,none,1,Neutral,-2,4
-2025-01-23,Healthcare,XLV,,none,1,Neutral,1,4
-2025-01-23,Nasdaq Growth,QQQ,,none,1,Neutral,-1,4
-2025-01-23,Utilities,XLU,,none,1,Neutral,1,4
-2025-01-23,Energy,XLE,,none,0,Neutral,-1,5
-2025-01-23,Biotechnology,XBI,,none,-1,Neutral,-1,6
-2025-01-23,Communication Services,XLC,,none,-1,Neutral,-1,6
-2025-01-23,Consumer Discretionary,XLY,,none,-1,Neutral,-1,6
-2025-01-23,Real Estate,XLRE,,none,-1,Neutral,-1,6
-2025-01-23,Consumer Staples,XLP,SZK,short,-3,Bear,-1,7
-2025-01-24,Industrials,XLI,,none,2,Neutral,-2,1
-2025-01-24,Materials,XLB,,none,2,Neutral,0,1
-2025-01-24,Communication Services,XLC,,none,1,Neutral,2,2
-2025-01-24,Healthcare,XLV,,none,1,Neutral,0,2
-2025-01-24,Nasdaq Growth,QQQ,,none,1,Neutral,0,2
-2025-01-24,Technology,XLK,,none,1,Neutral,-2,2
-2025-01-24,Energy,XLE,,none,0,Neutral,0,3
-2025-01-24,Financials,XLF,,none,0,Neutral,-1,3
-2025-01-24,Real Estate,XLRE,,none,0,Neutral,1,3
-2025-01-24,Semiconductors,SMH,,none,0,Neutral,-3,3
-2025-01-24,Utilities,XLU,,none,0,Neutral,-1,3
-2025-01-24,Biotechnology,XBI,,none,-1,Neutral,0,4
-2025-01-24,Consumer Discretionary,XLY,,none,-1,Neutral,0,4
-2025-01-24,Consumer Staples,XLP,SZK,short,-3,Bear,0,5
-2025-01-27,Healthcare,XLV,CURE,long,4,Bull,3,1
-2025-01-27,Biotechnology,XBI,LABU,long,3,Bull,4,2
-2025-01-27,Communication Services,XLC,,none,2,Neutral,1,3
-2025-01-27,Industrials,XLI,,none,2,Neutral,0,3
-2025-01-27,Materials,XLB,,none,2,Neutral,0,3
-2025-01-27,Energy,XLE,,none,1,Neutral,1,4
-2025-01-27,Financials,XLF,,none,1,Neutral,1,4
-2025-01-27,Real Estate,XLRE,,none,1,Neutral,1,4
-2025-01-27,Utilities,XLU,,none,1,Neutral,1,4
-2025-01-27,Consumer Discretionary,XLY,,none,0,Neutral,1,5
-2025-01-27,Nasdaq Growth,QQQ,,none,0,Neutral,-1,5
-2025-01-27,Consumer Staples,XLP,,none,-1,Neutral,2,6
-2025-01-27,Technology,XLK,,none,-1,Neutral,-2,6
-2025-01-27,Semiconductors,SMH,SOXS,short,-3,Bear,-3,7
-2025-01-28,Communication Services,XLC,,none,1,Neutral,-1,1
-2025-01-28,Financials,XLF,,none,1,Neutral,0,1
-2025-01-28,Healthcare,XLV,,none,1,Neutral,-3,1
-2025-01-28,Biotechnology,XBI,,none,0,Neutral,-3,2
-2025-01-28,Industrials,XLI,,none,0,Neutral,-2,2
-2025-01-28,Materials,XLB,,none,0,Neutral,-2,2
-2025-01-28,Nasdaq Growth,QQQ,,none,0,Neutral,0,2
-2025-01-28,Real Estate,XLRE,,none,0,Neutral,-1,2
-2025-01-28,Consumer Staples,XLP,,none,-1,Neutral,0,3
-2025-01-28,Consumer Discretionary,XLY,,none,-2,Neutral,-2,4
-2025-01-28,Energy,XLE,,none,-2,Neutral,-3,4
-2025-01-28,Technology,XLK,,none,-2,Neutral,-1,4
-2025-01-28,Utilities,XLU,,none,-2,Neutral,-3,4
-2025-01-28,Semiconductors,SMH,SOXS,short,-3,Bear,0,5
-2025-01-29,Financials,XLF,,none,2,Neutral,1,1
-2025-01-29,Biotechnology,XBI,,none,1,Neutral,1,2
-2025-01-29,Communication Services,XLC,,none,1,Neutral,0,2
-2025-01-29,Healthcare,XLV,,none,1,Neutral,0,2
-2025-01-29,Materials,XLB,,none,1,Neutral,1,2
-2025-01-29,Real Estate,XLRE,,none,1,Neutral,1,2
-2025-01-29,Energy,XLE,,none,0,Neutral,2,3
-2025-01-29,Industrials,XLI,,none,0,Neutral,0,3
-2025-01-29,Utilities,XLU,,none,0,Neutral,2,3
-2025-01-29,Consumer Discretionary,XLY,,none,-1,Neutral,1,4
-2025-01-29,Consumer Staples,XLP,,none,-1,Neutral,0,4
-2025-01-29,Nasdaq Growth,QQQ,,none,-2,Neutral,-2,5
-2025-01-29,Technology,XLK,,none,-2,Neutral,0,5
-2025-01-29,Semiconductors,SMH,SOXS,short,-4,Bear,-1,6
-2025-01-30,Financials,XLF,FAS,long,3,Bull,1,1
-2025-01-30,Communication Services,XLC,,none,2,Neutral,1,2
-2025-01-30,Biotechnology,XBI,,none,1,Neutral,0,3
-2025-01-30,Consumer Discretionary,XLY,,none,1,Neutral,2,3
-2025-01-30,Healthcare,XLV,,none,1,Neutral,0,3
-2025-01-30,Industrials,XLI,,none,1,Neutral,1,3
-2025-01-30,Materials,XLB,,none,1,Neutral,0,3
-2025-01-30,Utilities,XLU,,none,1,Neutral,1,3
-2025-01-30,Real Estate,XLRE,,none,0,Neutral,-1,4
-2025-01-30,Consumer Staples,XLP,,none,-1,Neutral,0,5
-2025-01-30,Energy,XLE,,none,-1,Neutral,-1,5
-2025-01-30,Nasdaq Growth,QQQ,,none,-1,Neutral,1,5
-2025-01-30,Technology,XLK,,none,-2,Neutral,0,6
-2025-01-30,Semiconductors,SMH,SOXS,short,-5,Bear,-1,7
+2025-01-23,Industrials,XLI,DUSL,long,3,Bull,-1,1
+2025-01-23,Semiconductors,SMH,,none,2,Neutral,0,2
+2025-01-23,Technology,XLK,,none,2,Neutral,0,2
+2025-01-23,Materials,XLB,,none,1,Neutral,0,3
+2025-01-23,Biotechnology,XBI,,none,0,Neutral,0,4
+2025-01-23,Communication Services,XLC,,none,0,Neutral,0,4
+2025-01-23,Consumer Discretionary,XLY,,none,0,Neutral,0,4
+2025-01-23,Financials,XLF,,none,0,Neutral,-3,4
+2025-01-23,Healthcare,XLV,,none,0,Neutral,0,4
+2025-01-23,Nasdaq Growth,QQQ,,none,0,Neutral,-2,4
+2025-01-23,Real Estate,XLRE,,none,0,Neutral,0,4
+2025-01-23,Utilities,XLU,,none,0,Neutral,0,4
+2025-01-23,Energy,XLE,,none,-1,Neutral,-2,5
+2025-01-23,Consumer Staples,XLP,,none,-2,Neutral,0,6
+2025-01-24,Industrials,XLI,,none,1,Neutral,-2,1
+2025-01-24,Materials,XLB,,none,1,Neutral,0,1
+2025-01-24,Biotechnology,XBI,,none,0,Neutral,0,2
+2025-01-24,Communication Services,XLC,,none,0,Neutral,0,2
+2025-01-24,Consumer Discretionary,XLY,,none,0,Neutral,0,2
+2025-01-24,Healthcare,XLV,,none,0,Neutral,0,2
+2025-01-24,Nasdaq Growth,QQQ,,none,0,Neutral,0,2
+2025-01-24,Technology,XLK,,none,0,Neutral,-2,2
+2025-01-24,Energy,XLE,,none,-1,Neutral,0,3
+2025-01-24,Financials,XLF,,none,-1,Neutral,-1,3
+2025-01-24,Real Estate,XLRE,,none,-1,Neutral,-1,3
+2025-01-24,Semiconductors,SMH,,none,-1,Neutral,-3,3
+2025-01-24,Utilities,XLU,,none,-1,Neutral,-1,3
+2025-01-24,Consumer Staples,XLP,,none,-2,Neutral,0,4
+2025-01-27,Healthcare,XLV,CURE,long,3,Bull,3,1
+2025-01-27,Biotechnology,XBI,,none,2,Neutral,2,2
+2025-01-27,Communication Services,XLC,,none,1,Neutral,1,3
+2025-01-27,Industrials,XLI,,none,1,Neutral,0,3
+2025-01-27,Materials,XLB,,none,1,Neutral,0,3
+2025-01-27,Consumer Staples,XLP,,none,0,Neutral,2,4
+2025-01-27,Energy,XLE,,none,0,Neutral,1,4
+2025-01-27,Financials,XLF,,none,0,Neutral,1,4
+2025-01-27,Real Estate,XLRE,,none,0,Neutral,1,4
+2025-01-27,Utilities,XLU,,none,0,Neutral,1,4
+2025-01-27,Consumer Discretionary,XLY,,none,-1,Neutral,-1,5
+2025-01-27,Nasdaq Growth,QQQ,,none,-1,Neutral,-1,5
+2025-01-27,Technology,XLK,,none,-2,Neutral,-2,6
+2025-01-27,Semiconductors,SMH,SOXS,short,-4,Bear,-3,7
+2025-01-28,Communication Services,XLC,,none,0,Neutral,-1,1
+2025-01-28,Consumer Staples,XLP,,none,0,Neutral,0,1
+2025-01-28,Financials,XLF,,none,0,Neutral,0,1
+2025-01-28,Healthcare,XLV,,none,0,Neutral,-3,1
+2025-01-28,Biotechnology,XBI,,none,-1,Neutral,-3,2
+2025-01-28,Consumer Discretionary,XLY,,none,-1,Neutral,0,2
+2025-01-28,Industrials,XLI,,none,-1,Neutral,-2,2
+2025-01-28,Materials,XLB,,none,-1,Neutral,-2,2
+2025-01-28,Nasdaq Growth,QQQ,,none,-1,Neutral,0,2
+2025-01-28,Real Estate,XLRE,,none,-1,Neutral,-1,2
+2025-01-28,Technology,XLK,,none,-1,Neutral,1,2
+2025-01-28,Energy,XLE,ERY,short,-3,Bear,-3,3
+2025-01-28,Utilities,XLU,SDP,short,-3,Bear,-3,3
+2025-01-28,Semiconductors,SMH,SOXS,short,-4,Bear,0,4
+2025-01-29,Financials,XLF,,none,1,Neutral,1,1
+2025-01-29,Biotechnology,XBI,,none,0,Neutral,1,2
+2025-01-29,Communication Services,XLC,,none,0,Neutral,0,2
+2025-01-29,Consumer Discretionary,XLY,,none,0,Neutral,1,2
+2025-01-29,Consumer Staples,XLP,,none,0,Neutral,0,2
+2025-01-29,Healthcare,XLV,,none,0,Neutral,0,2
+2025-01-29,Materials,XLB,,none,0,Neutral,1,2
+2025-01-29,Real Estate,XLRE,,none,0,Neutral,1,2
+2025-01-29,Energy,XLE,,none,-1,Neutral,2,3
+2025-01-29,Industrials,XLI,,none,-1,Neutral,0,3
+2025-01-29,Nasdaq Growth,QQQ,,none,-1,Neutral,0,3
+2025-01-29,Technology,XLK,,none,-1,Neutral,0,3
+2025-01-29,Utilities,XLU,,none,-1,Neutral,2,3
+2025-01-29,Semiconductors,SMH,SOXS,short,-5,Bear,-1,4
+2025-01-30,Financials,XLF,FAS,long,3,Bull,2,1
+2025-01-30,Communication Services,XLC,,none,2,Neutral,2,2
+2025-01-30,Biotechnology,XBI,,none,1,Neutral,1,3
+2025-01-30,Consumer Discretionary,XLY,,none,1,Neutral,1,3
+2025-01-30,Healthcare,XLV,,none,1,Neutral,1,3
+2025-01-30,Industrials,XLI,,none,1,Neutral,2,3
+2025-01-30,Materials,XLB,,none,1,Neutral,1,3
+2025-01-30,Utilities,XLU,,none,1,Neutral,2,3
+2025-01-30,Real Estate,XLRE,,none,0,Neutral,0,4
+2025-01-30,Consumer Staples,XLP,,none,-1,Neutral,-1,5
+2025-01-30,Energy,XLE,,none,-1,Neutral,0,5
+2025-01-30,Nasdaq Growth,QQQ,,none,-1,Neutral,0,5
+2025-01-30,Technology,XLK,,none,-2,Neutral,-1,6
+2025-01-30,Semiconductors,SMH,SOXS,short,-5,Bear,0,7
 2025-01-31,Biotechnology,XBI,,none,2,Neutral,1,1
 2025-01-31,Communication Services,XLC,,none,2,Neutral,0,1
 2025-01-31,Healthcare,XLV,,none,2,Neutral,1,1
@@ -685,90 +615,90 @@ date,sector,signal_etf,selected_etf,direction,total_score,signal_state,score_cha
 2025-02-27,Nasdaq Growth,QQQ,SQQQ,short,-4,Bear,-1,6
 2025-02-27,Semiconductors,SMH,SOXS,short,-4,Bear,-1,6
 2025-02-27,Technology,XLK,TECS,short,-4,Bear,-1,6
-2025-02-28,Consumer Staples,XLP,UGE,long,5,Bull,2,1
-2025-02-28,Healthcare,XLV,CURE,long,5,Bull,2,1
-2025-02-28,Real Estate,XLRE,DRN,long,5,Bull,2,1
-2025-02-28,Utilities,XLU,UTSL,long,4,Bull,3,2
-2025-02-28,Communication Services,XLC,LTL,long,3,Bull,2,3
-2025-02-28,Energy,XLE,,none,2,Neutral,2,4
-2025-02-28,Financials,XLF,,none,2,Neutral,2,4
-2025-02-28,Industrials,XLI,,none,1,Neutral,2,5
-2025-02-28,Materials,XLB,,none,1,Neutral,1,5
-2025-02-28,Biotechnology,XBI,LABD,short,-3,Bear,0,6
-2025-02-28,Consumer Discretionary,XLY,SCC,short,-4,Bear,0,7
-2025-02-28,Nasdaq Growth,QQQ,SQQQ,short,-4,Bear,0,7
-2025-02-28,Technology,XLK,TECS,short,-4,Bear,0,7
-2025-02-28,Semiconductors,SMH,SOXS,short,-6,Strong Bear,-2,8
-2025-03-03,Consumer Staples,XLP,UGE,long,5,Bull,0,1
-2025-03-03,Healthcare,XLV,CURE,long,5,Bull,0,1
-2025-03-03,Real Estate,XLRE,DRN,long,5,Bull,0,1
-2025-03-03,Utilities,XLU,UTSL,long,4,Bull,0,2
-2025-03-03,Financials,XLF,FAS,long,3,Bull,1,3
-2025-03-03,Communication Services,XLC,,none,1,Neutral,-2,4
-2025-03-03,Energy,XLE,ERY,short,-3,Bear,-5,5
-2025-03-03,Industrials,XLI,SIJ,short,-3,Bear,-4,5
-2025-03-03,Materials,XLB,SMN,short,-3,Bear,-4,5
-2025-03-03,Consumer Discretionary,XLY,SCC,short,-5,Bear,-1,6
-2025-03-03,Biotechnology,XBI,LABD,short,-6,Strong Bear,-3,7
-2025-03-03,Nasdaq Growth,QQQ,SQQQ,short,-7,Strong Bear,-3,8
-2025-03-03,Semiconductors,SMH,SOXS,short,-7,Strong Bear,-1,8
-2025-03-03,Technology,XLK,TECS,short,-7,Strong Bear,-3,8
-2025-03-04,Consumer Staples,XLP,UGE,long,5,Bull,0,1
-2025-03-04,Healthcare,XLV,CURE,long,5,Bull,0,1
-2025-03-04,Real Estate,XLRE,DRN,long,5,Bull,0,1
-2025-03-04,Utilities,XLU,UTSL,long,5,Bull,1,1
-2025-03-04,Biotechnology,XBI,LABD,short,-3,Bear,3,2
-2025-03-04,Communication Services,XLC,,short,-3,Bear,-4,2
-2025-03-04,Energy,XLE,ERY,short,-3,Bear,0,2
-2025-03-04,Financials,XLF,FAZ,short,-3,Bear,-6,2
-2025-03-04,Industrials,XLI,SIJ,short,-3,Bear,0,2
-2025-03-04,Materials,XLB,SMN,short,-3,Bear,0,2
-2025-03-04,Consumer Discretionary,XLY,SCC,short,-5,Bear,0,3
-2025-03-04,Nasdaq Growth,QQQ,SQQQ,short,-5,Bear,2,3
-2025-03-04,Semiconductors,SMH,SOXS,short,-7,Strong Bear,0,4
-2025-03-04,Technology,XLK,TECS,short,-7,Strong Bear,0,4
-2025-03-05,Consumer Staples,XLP,UGE,long,5,Bull,0,1
-2025-03-05,Healthcare,XLV,CURE,long,5,Bull,0,1
-2025-03-05,Real Estate,XLRE,DRN,long,5,Bull,0,1
-2025-03-05,Materials,XLB,,none,2,Neutral,5,2
-2025-03-05,Communication Services,XLC,,none,1,Neutral,4,3
-2025-03-05,Utilities,XLU,,none,-1,Neutral,-6,4
-2025-03-05,Biotechnology,XBI,LABD,short,-3,Bear,0,5
-2025-03-05,Consumer Discretionary,XLY,SCC,short,-3,Bear,2,5
-2025-03-05,Financials,XLF,FAZ,short,-3,Bear,0,5
-2025-03-05,Industrials,XLI,SIJ,short,-3,Bear,0,5
-2025-03-05,Energy,XLE,ERY,short,-4,Bear,-1,6
-2025-03-05,Nasdaq Growth,QQQ,SQQQ,short,-5,Bear,0,7
-2025-03-05,Semiconductors,SMH,SOXS,short,-7,Strong Bear,0,8
-2025-03-05,Technology,XLK,TECS,short,-7,Strong Bear,0,8
-2025-03-06,Consumer Staples,XLP,UGE,long,5,Bull,0,1
-2025-03-06,Healthcare,XLV,CURE,long,5,Bull,0,1
-2025-03-06,Real Estate,XLRE,DRN,long,5,Bull,0,1
-2025-03-06,Materials,XLB,,none,2,Neutral,0,2
-2025-03-06,Financials,XLF,,none,-2,Neutral,1,3
-2025-03-06,Industrials,XLI,,none,-2,Neutral,1,3
-2025-03-06,Biotechnology,XBI,LABD,short,-3,Bear,0,4
-2025-03-06,Communication Services,XLC,,short,-3,Bear,-4,4
-2025-03-06,Consumer Discretionary,XLY,SCC,short,-3,Bear,0,4
-2025-03-06,Utilities,XLU,SDP,short,-3,Bear,-2,4
-2025-03-06,Energy,XLE,ERY,short,-5,Bear,-1,5
-2025-03-06,Nasdaq Growth,QQQ,SQQQ,short,-5,Bear,0,5
-2025-03-06,Semiconductors,SMH,SOXS,short,-5,Bear,2,5
-2025-03-06,Technology,XLK,TECS,short,-5,Bear,2,5
-2025-03-07,Consumer Staples,XLP,UGE,long,5,Bull,0,1
-2025-03-07,Healthcare,XLV,CURE,long,5,Bull,0,1
-2025-03-07,Real Estate,XLRE,DRN,long,5,Bull,0,1
-2025-03-07,Materials,XLB,UYM,long,3,Bull,1,2
-2025-03-07,Industrials,XLI,,none,-2,Neutral,0,3
-2025-03-07,Biotechnology,XBI,LABD,short,-3,Bear,0,4
-2025-03-07,Communication Services,XLC,,short,-3,Bear,0,4
-2025-03-07,Energy,XLE,ERY,short,-3,Bear,2,4
-2025-03-07,Utilities,XLU,SDP,short,-3,Bear,0,4
-2025-03-07,Consumer Discretionary,XLY,SCC,short,-5,Bear,-2,5
-2025-03-07,Financials,XLF,FAZ,short,-5,Bear,-3,5
-2025-03-07,Nasdaq Growth,QQQ,SQQQ,short,-5,Bear,0,5
-2025-03-07,Semiconductors,SMH,SOXS,short,-5,Bear,0,5
-2025-03-07,Technology,XLK,TECS,short,-5,Bear,0,5
+2025-02-28,Consumer Staples,XLP,UGE,long,3,Bull,0,1
+2025-02-28,Healthcare,XLV,CURE,long,3,Bull,0,1
+2025-02-28,Real Estate,XLRE,DRN,long,3,Bull,0,1
+2025-02-28,Utilities,XLU,,none,2,Neutral,1,2
+2025-02-28,Communication Services,XLC,,none,1,Neutral,0,3
+2025-02-28,Energy,XLE,,none,0,Neutral,0,4
+2025-02-28,Financials,XLF,,none,0,Neutral,0,4
+2025-02-28,Biotechnology,XBI,,none,-1,Neutral,2,5
+2025-02-28,Industrials,XLI,,none,-1,Neutral,0,5
+2025-02-28,Materials,XLB,,none,-1,Neutral,-1,5
+2025-02-28,Consumer Discretionary,XLY,,none,-2,Neutral,2,6
+2025-02-28,Nasdaq Growth,QQQ,,none,-2,Neutral,2,6
+2025-02-28,Technology,XLK,,none,-2,Neutral,2,6
+2025-02-28,Semiconductors,SMH,SOXS,short,-4,Bear,0,7
+2025-03-03,Consumer Staples,XLP,UGE,long,3,Bull,0,1
+2025-03-03,Healthcare,XLV,CURE,long,3,Bull,0,1
+2025-03-03,Real Estate,XLRE,DRN,long,3,Bull,0,1
+2025-03-03,Utilities,XLU,,none,2,Neutral,0,2
+2025-03-03,Financials,XLF,,none,1,Neutral,1,3
+2025-03-03,Communication Services,XLC,,none,-1,Neutral,-2,4
+2025-03-03,Energy,XLE,,none,-1,Neutral,-1,4
+2025-03-03,Industrials,XLI,,none,-1,Neutral,0,4
+2025-03-03,Materials,XLB,,none,-1,Neutral,0,4
+2025-03-03,Consumer Discretionary,XLY,SCC,short,-3,Bear,-1,5
+2025-03-03,Biotechnology,XBI,LABD,short,-4,Bear,-3,6
+2025-03-03,Nasdaq Growth,QQQ,SQQQ,short,-5,Bear,-3,7
+2025-03-03,Semiconductors,SMH,SOXS,short,-5,Bear,-1,7
+2025-03-03,Technology,XLK,TECS,short,-5,Bear,-3,7
+2025-03-04,Consumer Staples,XLP,UGE,long,3,Bull,0,1
+2025-03-04,Healthcare,XLV,CURE,long,3,Bull,0,1
+2025-03-04,Real Estate,XLRE,DRN,long,3,Bull,0,1
+2025-03-04,Utilities,XLU,UTSL,long,3,Bull,1,1
+2025-03-04,Biotechnology,XBI,,none,-1,Neutral,3,2
+2025-03-04,Communication Services,XLC,,none,-1,Neutral,0,2
+2025-03-04,Energy,XLE,,none,-1,Neutral,0,2
+2025-03-04,Financials,XLF,,none,-1,Neutral,-2,2
+2025-03-04,Industrials,XLI,,none,-1,Neutral,0,2
+2025-03-04,Materials,XLB,,none,-1,Neutral,0,2
+2025-03-04,Consumer Discretionary,XLY,SCC,short,-3,Bear,0,3
+2025-03-04,Nasdaq Growth,QQQ,SQQQ,short,-3,Bear,2,3
+2025-03-04,Semiconductors,SMH,SOXS,short,-5,Bear,0,4
+2025-03-04,Technology,XLK,TECS,short,-5,Bear,0,4
+2025-03-05,Consumer Staples,XLP,UGE,long,3,Bull,0,1
+2025-03-05,Healthcare,XLV,CURE,long,3,Bull,0,1
+2025-03-05,Real Estate,XLRE,DRN,long,3,Bull,0,1
+2025-03-05,Utilities,XLU,,none,1,Neutral,-2,2
+2025-03-05,Materials,XLB,,none,0,Neutral,1,3
+2025-03-05,Biotechnology,XBI,,none,-1,Neutral,0,4
+2025-03-05,Communication Services,XLC,,none,-1,Neutral,0,4
+2025-03-05,Consumer Discretionary,XLY,,none,-1,Neutral,2,4
+2025-03-05,Financials,XLF,,none,-1,Neutral,0,4
+2025-03-05,Industrials,XLI,,none,-1,Neutral,0,4
+2025-03-05,Energy,XLE,,none,-2,Neutral,-1,5
+2025-03-05,Nasdaq Growth,QQQ,SQQQ,short,-3,Bear,0,6
+2025-03-05,Semiconductors,SMH,SOXS,short,-5,Bear,0,7
+2025-03-05,Technology,XLK,TECS,short,-5,Bear,0,7
+2025-03-06,Consumer Staples,XLP,UGE,long,3,Bull,0,1
+2025-03-06,Healthcare,XLV,CURE,long,3,Bull,0,1
+2025-03-06,Real Estate,XLRE,DRN,long,3,Bull,0,1
+2025-03-06,Financials,XLF,,none,0,Neutral,1,2
+2025-03-06,Industrials,XLI,,none,0,Neutral,1,2
+2025-03-06,Materials,XLB,,none,0,Neutral,0,2
+2025-03-06,Biotechnology,XBI,,none,-1,Neutral,0,3
+2025-03-06,Communication Services,XLC,,none,-1,Neutral,0,3
+2025-03-06,Consumer Discretionary,XLY,,none,-1,Neutral,0,3
+2025-03-06,Utilities,XLU,,none,-1,Neutral,-2,3
+2025-03-06,Energy,XLE,ERY,short,-3,Bear,-1,4
+2025-03-06,Nasdaq Growth,QQQ,SQQQ,short,-3,Bear,0,4
+2025-03-06,Semiconductors,SMH,SOXS,short,-3,Bear,2,4
+2025-03-06,Technology,XLK,TECS,short,-3,Bear,2,4
+2025-03-07,Consumer Staples,XLP,UGE,long,5,Bull,2,1
+2025-03-07,Healthcare,XLV,CURE,long,5,Bull,2,1
+2025-03-07,Real Estate,XLRE,DRN,long,5,Bull,2,1
+2025-03-07,Materials,XLB,UYM,long,3,Bull,3,2
+2025-03-07,Industrials,XLI,,none,-2,Neutral,-2,3
+2025-03-07,Biotechnology,XBI,LABD,short,-3,Bear,-2,4
+2025-03-07,Communication Services,XLC,,short,-3,Bear,-2,4
+2025-03-07,Energy,XLE,ERY,short,-3,Bear,0,4
+2025-03-07,Utilities,XLU,SDP,short,-3,Bear,-2,4
+2025-03-07,Consumer Discretionary,XLY,SCC,short,-5,Bear,-4,5
+2025-03-07,Financials,XLF,FAZ,short,-5,Bear,-5,5
+2025-03-07,Nasdaq Growth,QQQ,SQQQ,short,-5,Bear,-2,5
+2025-03-07,Semiconductors,SMH,SOXS,short,-5,Bear,-2,5
+2025-03-07,Technology,XLK,TECS,short,-5,Bear,-2,5
 2025-03-10,Consumer Staples,XLP,UGE,long,5,Bull,0,1
 2025-03-10,Healthcare,XLV,CURE,long,5,Bull,0,1
 2025-03-10,Real Estate,XLRE,DRN,long,5,Bull,0,1
@@ -7002,14 +6932,70 @@ date,sector,signal_etf,selected_etf,direction,total_score,signal_state,score_cha
 2026-12-15,Communication Services,XLC,LTL,long,5,Bull,0,1
 2026-12-15,Biotechnology,XBI,LABU,long,4,Bull,0,2
 2026-12-15,Real Estate,XLRE,,none,2,Neutral,0,3
-2026-12-15,Consumer Staples,XLP,,none,-2,Neutral,0,4
-2026-12-15,Utilities,XLU,,none,-2,Neutral,3,4
-2026-12-15,Consumer Discretionary,XLY,SCC,short,-3,Bear,0,5
-2026-12-15,Industrials,XLI,SIJ,short,-3,Bear,0,5
-2026-12-15,Nasdaq Growth,QQQ,SQQQ,short,-3,Bear,0,5
-2026-12-15,Technology,XLK,TECS,short,-3,Bear,0,5
-2026-12-15,Healthcare,XLV,RXD,short,-4,Bear,-2,6
-2026-12-15,Semiconductors,SMH,SOXS,short,-4,Bear,0,6
-2026-12-15,Financials,XLF,FAZ,short,-5,Bear,0,7
-2026-12-15,Materials,XLB,SMN,short,-5,Bear,0,7
-2026-12-15,Energy,XLE,ERY,short,-6,Strong Bear,-1,8
+2026-12-15,Consumer Discretionary,XLY,SCC,short,-3,Bear,0,4
+2026-12-15,Nasdaq Growth,QQQ,SQQQ,short,-3,Bear,0,4
+2026-12-15,Consumer Staples,XLP,SZK,short,-4,Bear,-2,5
+2026-12-15,Healthcare,XLV,RXD,short,-4,Bear,-2,5
+2026-12-15,Semiconductors,SMH,SOXS,short,-4,Bear,0,5
+2026-12-15,Utilities,XLU,SDP,short,-4,Bear,1,5
+2026-12-15,Financials,XLF,FAZ,short,-5,Bear,0,6
+2026-12-15,Industrials,XLI,SIJ,short,-5,Bear,-2,6
+2026-12-15,Materials,XLB,SMN,short,-5,Bear,0,6
+2026-12-15,Technology,XLK,TECS,short,-5,Bear,-2,6
+2026-12-15,Energy,XLE,ERY,short,-6,Strong Bear,-1,7
+2026-12-16,Communication Services,XLC,LTL,long,5,Bull,0,1
+2026-12-16,Biotechnology,XBI,LABU,long,3,Bull,-1,2
+2026-12-16,Real Estate,XLRE,DRN,long,3,Bull,1,2
+2026-12-16,Consumer Discretionary,XLY,SCC,short,-3,Bear,0,3
+2026-12-16,Nasdaq Growth,QQQ,SQQQ,short,-3,Bear,0,3
+2026-12-16,Semiconductors,SMH,SOXS,short,-3,Bear,1,3
+2026-12-16,Technology,XLK,TECS,short,-3,Bear,2,3
+2026-12-16,Consumer Staples,XLP,SZK,short,-5,Bear,-1,4
+2026-12-16,Financials,XLF,FAZ,short,-5,Bear,0,4
+2026-12-16,Healthcare,XLV,RXD,short,-5,Bear,-1,4
+2026-12-16,Industrials,XLI,SIJ,short,-5,Bear,0,4
+2026-12-16,Materials,XLB,SMN,short,-5,Bear,0,4
+2026-12-16,Utilities,XLU,SDP,short,-5,Bear,-1,4
+2026-12-16,Energy,XLE,ERY,short,-6,Strong Bear,0,5
+2026-12-17,Communication Services,XLC,LTL,long,5,Bull,0,1
+2026-12-17,Biotechnology,XBI,LABU,long,3,Bull,0,2
+2026-12-17,Real Estate,XLRE,DRN,long,3,Bull,0,2
+2026-12-17,Nasdaq Growth,QQQ,,none,0,Neutral,3,3
+2026-12-17,Semiconductors,SMH,,none,0,Neutral,3,3
+2026-12-17,Technology,XLK,,none,-1,Neutral,2,4
+2026-12-17,Consumer Discretionary,XLY,SCC,short,-3,Bear,0,5
+2026-12-17,Consumer Staples,XLP,SZK,short,-3,Bear,2,5
+2026-12-17,Financials,XLF,FAZ,short,-3,Bear,2,5
+2026-12-17,Healthcare,XLV,RXD,short,-3,Bear,2,5
+2026-12-17,Utilities,XLU,SDP,short,-3,Bear,2,5
+2026-12-17,Industrials,XLI,SIJ,short,-4,Bear,1,6
+2026-12-17,Materials,XLB,SMN,short,-4,Bear,1,6
+2026-12-17,Energy,XLE,ERY,short,-7,Strong Bear,-1,7
+2026-12-18,Communication Services,XLC,LTL,long,5,Bull,0,1
+2026-12-18,Real Estate,XLRE,DRN,long,3,Bull,0,2
+2026-12-18,Biotechnology,XBI,,none,2,Neutral,-1,3
+2026-12-18,Consumer Discretionary,XLY,,none,0,Neutral,3,4
+2026-12-18,Nasdaq Growth,QQQ,,none,0,Neutral,0,4
+2026-12-18,Semiconductors,SMH,,none,0,Neutral,0,4
+2026-12-18,Technology,XLK,,none,0,Neutral,1,4
+2026-12-18,Consumer Staples,XLP,SZK,short,-4,Bear,-1,5
+2026-12-18,Financials,XLF,FAZ,short,-4,Bear,-1,5
+2026-12-18,Healthcare,XLV,RXD,short,-4,Bear,-1,5
+2026-12-18,Industrials,XLI,SIJ,short,-4,Bear,0,5
+2026-12-18,Materials,XLB,SMN,short,-4,Bear,0,5
+2026-12-18,Utilities,XLU,SDP,short,-4,Bear,-1,5
+2026-12-18,Energy,XLE,ERY,short,-5,Bear,2,6
+2026-12-21,Communication Services,XLC,LTL,long,7,Strong Bull,2,1
+2026-12-21,Nasdaq Growth,QQQ,TQQQ,long,7,Strong Bull,7,1
+2026-12-21,Industrials,XLI,DUSL,long,3,Bull,7,2
+2026-12-21,Semiconductors,SMH,SOXL,long,3,Bull,3,2
+2026-12-21,Biotechnology,XBI,,none,2,Neutral,0,3
+2026-12-21,Real Estate,XLRE,,none,2,Neutral,-1,3
+2026-12-21,Technology,XLK,,none,2,Neutral,2,3
+2026-12-21,Consumer Discretionary,XLY,,none,1,Neutral,1,4
+2026-12-21,Consumer Staples,XLP,SZK,short,-4,Bear,0,5
+2026-12-21,Financials,XLF,FAZ,short,-4,Bear,0,5
+2026-12-21,Healthcare,XLV,RXD,short,-4,Bear,0,5
+2026-12-21,Utilities,XLU,SDP,short,-4,Bear,0,5
+2026-12-21,Energy,XLE,ERY,short,-5,Bear,0,6
+2026-12-21,Materials,XLB,SMN,short,-5,Bear,-1,6
