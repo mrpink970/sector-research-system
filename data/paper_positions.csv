@@ -1,1 +1,2 @@
-
+sector,ticker,direction,entry_date,entry_price,shares,highest_price,stop_pct,trailing_stop,entry_signal,entry_strength
+Communication Services,LTL,long,2026-12-22,25.33,192,25.6592,0.1,23.0933,Strong Bull,7.0
