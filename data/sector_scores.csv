@@ -6999,17 +6999,17 @@ date,sector,signal_etf,selected_etf,direction,total_score,signal_state,score_cha
 2026-12-23,Consumer Staples,XLP,SZK,short,-5,Bear,0,7
 2026-12-23,Healthcare,XLV,RXD,short,-5,Bear,0,7
 2026-12-23,Materials,XLB,SMN,short,-5,Bear,0,7
-2026-12-24,Biotechnology,XBI,,none,0,Neutral,-2,1
-2026-12-24,Communication Services,XLC,,none,0,Neutral,-7,1
-2026-12-24,Consumer Discretionary,XLY,,none,0,Neutral,-5,1
-2026-12-24,Consumer Staples,XLP,,none,0,Neutral,5,1
-2026-12-24,Energy,XLE,,none,0,Neutral,3,1
-2026-12-24,Financials,XLF,,none,0,Neutral,3,1
-2026-12-24,Healthcare,XLV,,none,0,Neutral,5,1
-2026-12-24,Industrials,XLI,,none,0,Neutral,-5,1
-2026-12-24,Materials,XLB,,none,0,Neutral,5,1
-2026-12-24,Nasdaq Growth,QQQ,,none,0,Neutral,-7,1
-2026-12-24,Real Estate,XLRE,,none,0,Neutral,-3,1
-2026-12-24,Semiconductors,SMH,,none,0,Neutral,-2,1
-2026-12-24,Technology,XLK,,none,0,Neutral,-2,1
-2026-12-24,Utilities,XLU,,none,0,Neutral,1,1
+2026-12-24,Communication Services,XLC,LTL,long,6,Strong Bull,-1,1
+2026-12-24,Nasdaq Growth,QQQ,TQQQ,long,4,Bull,-3,2
+2026-12-24,Consumer Discretionary,XLY,WANT,long,3,Bull,-2,3
+2026-12-24,Industrials,XLI,DUSL,long,3,Bull,-2,3
+2026-12-24,Real Estate,XLRE,DRN,long,3,Bull,0,3
+2026-12-24,Biotechnology,XBI,,none,2,Neutral,0,4
+2026-12-24,Technology,XLK,,none,0,Neutral,-2,5
+2026-12-24,Energy,XLE,,none,-1,Neutral,2,6
+2026-12-24,Utilities,XLU,,none,-1,Neutral,0,6
+2026-12-24,Semiconductors,SMH,,none,-2,Neutral,-4,7
+2026-12-24,Consumer Staples,XLP,SZK,short,-5,Bear,0,8
+2026-12-24,Financials,XLF,FAZ,short,-5,Bear,-2,8
+2026-12-24,Healthcare,XLV,RXD,short,-5,Bear,0,8
+2026-12-24,Materials,XLB,SMN,short,-5,Bear,0,8
